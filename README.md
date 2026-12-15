@@ -38,7 +38,20 @@ This v0.1 Reference Seed is built with **NestJS (TypeScript)**, **PostgreSQL 17 
 
 ---
 
-## Switching to 100% Offline Local Mode (Ollama)
+## Inference Configuration (DeepInfra Default vs. Local Ollama)
+
+By default, the Model Router targets **DeepInfra** (`768`-d embeddings via `BAAI/bge-base-en-v1.5`):
+
+```env
+AI_MODE=external
+LLM_BASE_URL=https://api.deepinfra.com/v1/openai
+LLM_MODEL=Qwen/Qwen2.5-7B-Instruct
+EMBED_BASE_URL=https://api.deepinfra.com/v1/openai
+EMBED_MODEL=BAAI/bge-base-en-v1.5
+AI_API_KEY=your_deepinfra_api_key
+```
+
+### Switching to 100% Offline Local Mode (Ollama)
 
 Update `.env` without changing any application code or re-indexing existing 768-d vectors:
 
