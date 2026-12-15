@@ -12,7 +12,7 @@
 
 Build and publish a working, runnable **v0.1 Reference Seed** of **Private Business Brain**.
 
-Rather than shipping a heavy end-user frontend in v0.1, this initial sprint proves the core architectural thesis of the Mozilla Foundation Fellowship proposal: **maintainable, privacy-preserving, low-footprint Community AI Infrastructure (CAI)** where document ingestion, role-based access filtering, hybrid search, pluggable model routing, and automated backup/recovery operate cleanly inside a minimal container footprint.
+Rather than shipping a heavy end-user frontend in v0.1, this initial sprint validates our core architectural thesis: **maintainable, privacy-preserving, low-footprint Community AI Infrastructure (CAI)** designed for resource-constrained schools, cooperatives, and SMEs. Document ingestion, role-based access filtering, hybrid search, pluggable model routing, and automated backup/recovery all operate cleanly inside a minimal container footprint that local innovation hubs can sustain without dedicated DevOps teams.
 
 ### Success Definition (v0.1 Done Criteria)
 1. A reproducible `docker-compose.yml` running **PostgreSQL 17 (`pgvector`)** and the **NestJS** API service.
